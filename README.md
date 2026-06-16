@@ -1,8 +1,8 @@
-# Konkan Fresh 🥭
+Konkan Fresh 
 
 Konkan Fresh is a full-stack e-commerce web application developed for selling authentic Konkan products such as mangoes, cashews, and pickles online.
 
-## 🚀 Features
+Features
 
 * User Registration & Login
 * Product Listing
@@ -12,29 +12,29 @@ Konkan Fresh is a full-stack e-commerce web application developed for selling au
 * Admin Dashboard
 * Product & Order Management
 
-## 🛠 Technologies Used
+Technologies Used
 
-### Frontend
+Frontend
 
 * React JS
 * Bootstrap
 * JavaScript
 
-### Backend
+Backend
 
 * Spring Boot
 * Java
 * REST APIs
 
-### Database
+Database
 
 * PostgreSQL
 
-### Payment Gateway
+Payment Gateway
 
 * Razorpay
 
-## 📦 Modules
+Modules
 
 * User Module
 * Product Module
@@ -43,6 +43,5 @@ Konkan Fresh is a full-stack e-commerce web application developed for selling au
 * Invoice Module
 * Admin Module
 
-## 💻 Developed By
-
-Your Name
+Developed By
+Kajal Puri
